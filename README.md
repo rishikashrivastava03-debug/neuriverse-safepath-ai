@@ -1,20 +1,37 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# NeuriVerse SafePath AI
 
-# Run and deploy your AI Studio app
+An intelligent AI-powered safe-route navigation system for women and vulnerable groups in India.
 
-This contains everything you need to run your app locally.
+## Features
 
-View your app in AI Studio: https://ai.studio/apps/1cdc9967-997b-4164-a3fa-fa9476a7701b
+- Safe Route Navigation
+- AI Risk Analysis
+- SOS Emergency System
+- Live Location Sharing
+- Nearby Safe Place Assistance
+- Emergency Contact Priority System
+- 112 India Emergency Integration
 
-## Run Locally
+## Tech Stack
 
-**Prerequisites:**  Node.js
+- React.js
+- TypeScript
+- Tailwind CSS
+- Framer Motion
+- Vite
 
+## Project Objective
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+NeuriVerse SafePath AI helps users travel safely by analyzing route safety, detecting unsafe zones, and providing intelligent emergency support.
+
+## Future Scope
+
+- Real-time crime analysis
+- Smart wearable integration
+- Offline SOS system
+- AI predictive safety engine
+- Community safety reporting
+
+## Team
+
+Developed for BGI Hackathon 2026
