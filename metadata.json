@@ -1,0 +1,13 @@
+{
+  "name": "NeuriVerse SafePath AI",
+  "description": "Futuristic AI-powered Indian safe-route navigation system for women and vulnerable groups, featuring real-time risk analysis and 112 India emergency integration.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "AI Risk Prediction",
+    "Live Location Tracking",
+    "Emergency SOS Response",
+    "Community Safety Analytics"
+  ]
+}
